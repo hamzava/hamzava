@@ -17,30 +17,30 @@ I was raised with a strong respect for tradition but I think forward, blending e
 
 ## 🔧 Skills  
 
-- 🔷 **Embedded Systems and Hardware:** STM32, ESP-32, Renesas RX-63N, ATMega328, Raspberry Pi, ROS2
+- 🔷 **Embedded Systems and Hardware:** STM32, ESP-32, FreeRTOS, Renesas RX-63N, ATMega328, Raspberry Pi, ROS2
 - 🔷 **Communication Protocols:** UART, I2C, SPI, ABN, CAN, FD-CAN, CANOpen (CiA 402)
-- 🔷 **Electronics Design:** Proteus, LTSpice, KiCad, Simulink, NI Multisim, Altium Designer, SkyCAD
-- 🔷 **Programming / Frameworks:** Embedded C, C++, ESP-IDF, MATLAB, Linux
+- 🔷 **Electronics Design:** Proteus, LTSpice, KiCad, Simulink, NI Multisim, Altium Designer, SaturnPCB, SkyCAD
+- 🔷 **Programming / Frameworks:** Embedded C, C++, Python, ESP-IDF, MATLAB, Linux
 - 🔷 **Productivity:** Microsoft Office, Git, Jira, Confluence
 ---
 
 ## 📂 Featured Projects  
 
 ### 🌦 ESP-32 based Environment Monitor
-A robust device equipped with **sensors** like **BME280** & **LTR390** to **sense**, **retrieve** and **store** *environment data* using **ESP-IDF** for monitoring purposes.
+Environment monitor on a custom **4-layer PCB** with **BME280** & **LTR390** sensors and an OLED display. **FreeRTOS** firmware in **ESP-IDF** with separate tasks, queues, a shared I2C bus and automatic sensor recovery.
 🔗 [Repository](https://github.com/hamzava/esp32-environment-monitor/tree/main)  
 
 ---
 
 ### ⚡ BLDC Motor Driver 
-Three-phase driver with **STM32 PWM control**, **MOSFET & Gate drivers**, and planned **Six Step Commutation** implementation.  
+Three-phase driver with **STM32 PWM control**, **MOSFET & Gate drivers**, and register-level **Six Step Commutation** using timer preload and COM events.  
 🔗 [Repository](https://github.com/hamzava/stm32-bldc-drive)  
 
 ---
 
 ### ⚡ High Torque FOC Based Actuator Driver - (WiP)
-Actuator driver with **STM32 based FOC & Motion Control**, **TMC6200 Gate Driver**, & **Magnetic Encoder for Close Loop Control** .<br>
-🔗 [Repository](https://github.com/hamzava/stm32-bldc-drive)  
+Actuator driver with **STM32 based FOC & Motion Control**, **TMC6200 Gate Driver**, & a **Magnetic Encoder** for closed-loop control. Open loop running, FOC in progress.<br>
+🔗 [Repository](https://github.com/hamzava/foc-actuator-driver)  
 
 ---
 
