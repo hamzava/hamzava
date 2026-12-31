@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 88" width="420" height="88" role="img" aria-labelledby="t">
+<title id="t">Email: hamza26afzal@gmail.com</title>
+<style>text{font-family:-apple-system,"Segoe UI",Helvetica,Arial,sans-serif;fill:#1C1B29}
+.b{font-weight:700}.s{fill:#4A4960}.i{fill:#1C1B29}
+.l{fill:none;stroke:#1C1B29;stroke-width:3;stroke-linecap:round;stroke-linejoin:round}
+.pulse{stroke:#FFF;stroke-dasharray:14 86;animation:run 2.4s linear infinite}
+.curve{stroke-dasharray:100;animation:draw 5s ease-out infinite}
+.type{animation:type 5s steps(12,end) infinite}
+.bits{animation:bits 3s linear infinite}
+.sweep{animation:sweep 4s ease-in-out infinite alternate}
+.drift{animation:drift 14s ease-in-out infinite alternate}
+.turn{animation:turn 40s linear infinite}
+@keyframes drift{from{transform:translate(-14px,10px)}to{transform:translate(16px,-12px)}}
+@keyframes turn{to{transform:rotate(360deg)}}
+@keyframes run{from{stroke-dashoffset:100}to{stroke-dashoffset:0}}
+@keyframes draw{0%{stroke-dashoffset:100}55%,100%{stroke-dashoffset:0}}
+@keyframes type{0%{transform:scaleX(0)}35%,100%{transform:scaleX(1)}}
+@keyframes bits{to{transform:translateX(-96px)}}
+@keyframes sweep{from{transform:translateX(0)}to{transform:translateX(var(--w))}}
+.tassel{animation:tassel 3s ease-in-out infinite alternate}@keyframes tassel{from{transform:rotate(-9deg)}to{transform:rotate(9deg)}}.go{animation:go 2.4s ease-in-out infinite}@keyframes go{0%,100%{transform:translateX(0)}50%{transform:translateX(5px)}}@media (prefers-reduced-motion:reduce){*{animation:none!important}}</style>
+<rect x="8" width="412" height="88" rx="16" fill="#F0EEF6"/><path d="M420 73V14A14 14 0 0 0 406 0H347A73 73 0 0 0 420 73Z" fill="#FFCFC5"/><g transform="translate(28 20)"><rect width="48" height="48" rx="12" fill="#FF7D68"/><rect x="9" y="13" width="30" height="22" rx="3" class="l"/><path class="l" d="M10 15L24 26L38 15"/></g><text class="b" x="94" y="40" font-size="20">Email</text><text class="s" x="94" y="65" font-size="16">hamza26afzal@gmail.com</text><g class="go"><path d="M374 44H394M386 36L394 44L386 52" fill="none" stroke="#C23F29" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></g>
+</svg>
